@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+  <title>FinLit Pulse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+  <main class="container">
+  <div id="progress-container">
+  <div id="progress-bar"></div>
+</div>
+
+<div id="scenario-counter"></div>
+    <h1 id="title">FinLit Pulse</h1>
+      
+  <p class="intro">
+    A short interactive experience that helps you understand everyday financial decisions.
+  </p>
+  <button id="startBtn">Start Session</button>
+
+    <p id="context"></p>
+
+    <div id="choices"></div>
+
+    <div class="result">
+      <p id="outcome"></p>
+      <p id="insight"></p>
+      <p id="tip"></p>
+    </div>
+
+    <button id="next" onclick="nextScenario()">Next</button>
+    <button id="restart" onclick="restartSession()">Restart Session</button>
+
+    <p class="score">Financial Health Score: <span id="score">0</span></p>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
